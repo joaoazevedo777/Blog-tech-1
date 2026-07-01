@@ -12,4 +12,10 @@ main {
    color: #183c63;
    max-width: 800px;
    margin: 0 auto;
+   padding: 16px;
+}
+
+img {
+   width: 90px;
+   height: 80px;
 }
